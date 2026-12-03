@@ -23,13 +23,13 @@ spec:
   values:
     cmon:
       image:
-        tag: "4.16.0.B98"
+        tag: "4.16.0.B99"
     cavproxy:
       image:
-        tag: "4.16.0.B98"
+        tag: "4.16.0.B99"
     webhook:
       image:
-        tag: "4.16.0.B98"
+        tag: "4.16.0.B99"
     clusterAgent:
       image:
-        tag: "4.16.0.B98"
+        tag: "4.16.0.B99"
